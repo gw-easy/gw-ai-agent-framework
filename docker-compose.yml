@@ -1,0 +1,50 @@
+services:
+  # ===== 主服务：Vue 3 + Express + SQLite =====
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        - VITE_API_BASE_URL=/api
+    image: ai-agent-framework:latest
+    container_name: ai-agent-framework
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - CORS_ORIGIN=*
+    volumes:
+      # SQLite 数据库持久化
+      - ai-agent-db:/app/server/data/db
+      # Specs 持久化（可选）
+      - ai-agent-specs:/app/server/data/specs
+      # Skills 目录（可选，便于挂载自定义 skills）
+      - ai-agent-skills:/app/server/skills
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    networks:
+      - ai-agent-network
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+# 持久化卷声明（SQLite 数据不丢失）
+volumes:
+  ai-agent-db:
+    driver: local
+  ai-agent-specs:
+    driver: local
+  ai-agent-skills:
+    driver: local
+
+networks:
+  ai-agent-network:
+    driver: bridge

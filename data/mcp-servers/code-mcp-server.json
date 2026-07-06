@@ -1,0 +1,17 @@
+{
+  "id": "code-mcp-server",
+  "name": "code-mcp-server",
+  "description": "代码mcp服务器",
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@modelcontextprotocol/server-filesystem",
+    "D:\\AI_file\\agent-test"
+  ],
+  "url": "",
+  "env": {},
+  "headers": {},
+  "timeout": 5000,
+  "enabled": true
+}

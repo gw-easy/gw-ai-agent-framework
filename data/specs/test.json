@@ -1,0 +1,31 @@
+{
+  "id": "test",
+  "name": "test",
+  "version": "1.0.0",
+  "description": "test",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-4-turbo",
+    "temperature": 0.3,
+    "maxTokens": 4000
+  },
+  "behavior": {
+    "systemPrompt": "test",
+    "constraints": [
+      "test"
+    ],
+    "outputFormat": "markdown",
+    "tone": "professional",
+    "language": "zh-CN"
+  },
+  "skills": [
+    {
+      "id": "test",
+      "name": "test",
+      "enabled": true,
+      "priority": 1
+    }
+  ],
+  "createdAt": "2026-06-25T13:40:25.284Z",
+  "updatedAt": "2026-06-25T13:41:09.601Z"
+}

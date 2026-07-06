@@ -1,0 +1,36 @@
+{
+  "name": "vue-ai-agent-framework",
+  "version": "1.0.0",
+  "description": "A complete AI Agent development framework based on Vue 3 with Spec, Skills, and MCP integration",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "npm run dev:client & npm run dev:server",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd client && npm run build",
+    "build:server": "cd server && npm run build",
+    "start": "cd server && npm run start"
+  },
+  "keywords": [
+    "vue",
+    "ai-agent",
+    "mcp",
+    "skills",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "eventsource": "^4.1.0",
+    "ws": "^8.21.0"
+  },
+  "devDependencies": {
+    "@types/uuid": "^10.0.0"
+  }
+}

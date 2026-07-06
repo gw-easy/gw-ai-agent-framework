@@ -1,0 +1,184 @@
+# ============================================================
+# Dependencies
+# ============================================================
+node_modules/
+**/node_modules/
+package-lock.json
+client/package-lock.json
+server/package-lock.json
+shared/package-lock.json
+.yarn/
+.pnp.*
+
+# ============================================================
+# Build outputs
+# ============================================================
+dist/
+build/
+**/dist/
+**/build/
+*.tsbuildinfo
+*.tsbuildinfo.local
+.turbo/
+.parcel-cache/
+.cache/
+**/.cache/
+
+# ============================================================
+# Environment files (secrets / local config)
+# ============================================================
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+.env.*
+!.env.example
+!.env.*.example
+
+# ============================================================
+# IDE / Editor
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.history/
+.project
+.classpath
+.c9/
+.vs/
+*.sublime-workspace
+*.sublime-project
+
+# ============================================================
+# OS generated files
+# ============================================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+.rules
+BluefishLives
+
+# ============================================================
+# Logs
+# ============================================================
+logs/
+**/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.pid
+*.seed
+*.pid.lock
+
+# ============================================================
+# Test outputs & isolated test databases
+# ============================================================
+coverage/
+**/coverage/
+.nyc_output/
+test-results/
+test-results.xml
+.jest/
+vitest-*.log
+
+# Isolated test sqlite directories (created by vitest test-setup.ts)
+server/data/test-*/
+
+# ============================================================
+# Runtime data (keep configs / example specs tracked, ignore runtime dbs)
+# ============================================================
+# Keep these tracked (config / specs / example mcp-servers)
+!data/
+!data/mcp-servers/
+!data/specs/
+
+# Runtime dbs & temp-generated data in data/
+data/chat-history.json
+data/**/*.sqlite
+data/**/*.sqlite3
+data/**/*.db
+data/**/*-journal
+data/**/*.log
+
+# Runtime dbs under server/data
+server/data/
+server/data/**
+!server/data/db/
+!server/data/db/.gitkeep
+!server/data/db/*.keep
+
+# Databases (runtime only)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+server/data/db/*.sqlite
+server/data/db/*.sqlite3
+server/data/db/*-journal
+
+# Chat history json fallback
+chat-history.json
+
+# ============================================================
+# Docker / Deployment
+# ============================================================
+docker-data/
+docker-volumes/
+**/docker-data/
+**/docker-volumes/
+.docker-volume-root/
+
+# ============================================================
+# MCP configs with potential secrets
+# ============================================================
+data/mcp-servers/*.local.json
+data/mcp-servers/*.secrets.json
+data/mcp-servers/*.private.json
+
+# ============================================================
+# TypeScript / tooling / packaging
+# ============================================================
+*.tgz
+.eslintcache
+.stylelintcache
+node_repl_history
+
+# ============================================================
+# Temporary files
+# ============================================================
+tmp/
+temp/
+.tmp/
+*.tmp
+*.tmp.*
+*.bak
+*.orig
+*.old
+*.rej
+*.rerun
+*.save
+.DS_Store
+
+# ============================================================
+# Package manager locks / workspaces / caches
+# ============================================================
+.npm/
+.local
+
+# ============================================================
+# Editor backups
+# ============================================================
+*.save
+*.sublime-workspace
+*.sublime-project
